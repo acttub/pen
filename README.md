@@ -6,6 +6,7 @@ acttub 디자인 .pen 원본(Pencil, https://pen.dev).
 |---|---|
 | `acttub-design-system.pen` | **앱 디자인 시스템 정본.** 색·글자·모서리·간격 토큰(변수)과 재사용 부품 견본(`4 부품`, `5 화면 틀`). 규칙 글도 이 파일에 있다. acttub-platform은 HTML 사본 없이 이 파일을 바로 정본으로 본다(SOMA-1072) |
 | `acttub-app-screens.pen` | **앱 화면 개편 정본.** 앱 라우트의 상태 카드 1027장을 1 가입 중 · 2 첫 사용자 · 3 한 번 써 본 사용자 · 4 누구나 같은 화면 묶음으로 담는다. 카드 이름 `<화면>.<상태>`가 앱 라우트와 맞는다(`reading-new.file-ready` → `app/reading/new.tsx`). 2026-11-04 dev `a53e05264` 앱과 같게 디자인 시스템 부품 인스턴스로 다시 맞췄다(사진 없음). 부품과 변수는 `acttub-design-system.pen` 사본이다 |
+| `soma-1188-decisions.pen` | **1.2.0 바꿀 화면(SOMA-1188).** 1.2.0 화면은 시안 없이 코드로 먼저 만들었고, 그중 바꾸기로 정한 9곳(11/30 결정)의 안과 고른 안(초록)을 담는다. 번호는 Jira 첨부 `1.2.0-화면모음-SOMA-1188.pdf`의 페이지-항목. 앱이 이대로 바뀌면 정본(`acttub-app-screens.pen`)에 옮긴다. 내보낸 그림·연습 탭 아이콘은 `images/references/soma-1188/` |
 | `reading-flow-latest.pen` · `reading-background-ui.pen` | 2026-10-26 리딩 흐름과 백그라운드 리딩 화면 시안. 앱 화면 개편 전 작업으로, 화면 정본은 `acttub-app-screens.pen` |
 | `acttub 앱 (갈아엎기 복사본).pen` | **개편 전 앱 화면.** 새 화면 정본은 `acttub-app-screens.pen`. 2026-10-23 dev `8fcc6062` 코드 기준으로 맞췄다. 코드에서 갈 수 있는 라우트 59개(더미 탭·리다이렉트·개발 전용 미리보기 3개 제외)의 상태 화면을 그룹(`S`·`R`·`P`·`C` + 번호) 66개로 담는다. 구버전 화면은 지웠다. 작업 기록은 `~/.acttub-work/pen-sync-2026-10-23/` |
 | `acttub 웹.pen` | **웹 화면 정본** (모바일 웹 · 데스크톱 웹) |
@@ -26,7 +27,7 @@ acttub 디자인 .pen 원본(Pencil, https://pen.dev).
 | `images/reading-app-screens/art/` | `acttub-app-screens.pen` 리딩 카드가 쓰는 그림(썸네일·얼굴 등) |
 | `images/reading/` | `reading-flow-latest.pen` · `reading-background-ui.pen` 이 쓰는 이미지(10-22 dev 리딩 화면 캡처 등) |
 | `images/web/` | `acttub 웹.pen` 이 쓰는 이미지(워드마크 · 스토어 배지 · 마스코트 등). `site/` 는 웹사이트 사진 |
-| `images/references/` | 디자인 참고용 생성 이미지 · 화면 캡처. 일부는 `acttub 웹.pen` 캔버스에도 깔려 있다 |
+| `images/references/` | 디자인 참고용 생성 이미지 · 화면 캡처. 일부는 `acttub 웹.pen` 캔버스에도 깔려 있다. `soma-1188/` 은 `soma-1188-decisions.pen` 에서 내보낸 결정 그림(`00-all`·`01`~`09`)과 연습 탭 아이콘(`tab-practice*.png`, 앱 `assets/images/` 에 그대로 넣는 26px·2배·3배) |
 | `images/app/` · `images/app/acty/` · `images/current/` | `acttub 앱 (갈아엎기 복사본).pen` 이 쓰는 앱 이미지·액티 포즈(`apps/mobile/assets/images/acty`에서 복사) |
 | `images/app-capture-2026-10-21/` | `acttub 앱 (갈아엎기 복사본).pen` 이 쓰는 2026-10-21 폰 화면 캡처(개인 이메일은 흐림) |
 
